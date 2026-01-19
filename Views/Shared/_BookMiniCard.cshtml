@@ -1,0 +1,86 @@
+﻿@model LMS.Models.ViewModels.Sach.SachTraCuuItemVM
+@{
+    var img = string.IsNullOrWhiteSpace(Model.HinhAnh) ? null : Url.Content("~/images/" + Model.HinhAnh);
+}
+
+<a class="text-decoration-none" href="/Sach/ChiTiet/@Model.MaSach">
+    <div class="mini-book d-flex gap-2 align-items-center p-2 rounded-4 border bg-white">
+        <div class="thumb rounded-3 bg-light overflow-hidden d-flex align-items-center justify-content-center"
+             style="width:72px;height:52px;flex:0 0 auto;">
+            @if (img != null)
+            {
+                <img src="@img" style="width:100%;height:100%;object-fit:cover;" alt="@Model.TenSach" />
+            }
+            else
+            {
+                <div class="w-100 h-100 d-flex align-items-center justify-content-center text-muted">
+                    <i class="fa-regular fa-image fa-lg"></i>
+                </div>
+            }
+        </div>
+
+        <div class="flex-grow-1" style="min-width:0;">
+            <div class="title fw-semibold text-dark">@Model.TenSach</div>
+
+            <div class="meta text-muted small">
+                @if (!string.IsNullOrWhiteSpace(Model.TenTG))
+                {
+                    <span class="me-2"><i class="fa-solid fa-user-pen me-1"></i>@Model.TenTG</span>
+                }
+
+                @* Optional: nếu VM có TenNXB / TenChuDe thì show thêm *@
+                @if (!string.IsNullOrWhiteSpace(Model.TenNXB))
+                {
+                    <span class="me-2 d-inline-block"><i class="fa-solid fa-building me-1"></i>@Model.TenNXB</span>
+                }
+
+                @if (!string.IsNullOrWhiteSpace(Model.TenChuDe))
+                {
+                    <span class="d-inline-block"><i class="fa-solid fa-tag me-1"></i>@Model.TenChuDe</span>
+                }
+            </div>
+        </div>
+
+        <div class="ms-auto">
+            @if (Model.SoLuong > 0)
+            {
+                <span class="badge text-bg-success">
+                    <i class="fa-solid fa-circle-check me-1"></i>Còn
+                </span>
+            }
+            else
+            {
+                <span class="badge text-bg-secondary">
+                    <i class="fa-solid fa-circle-xmark me-1"></i>Hết
+                </span>
+            }
+        </div>
+    </div>
+</a>
+
+<style>
+    .mini-book {
+        transition: .15s ease;
+    }
+
+        .mini-book:hover {
+            transform: translateY(-1px);
+            border-color: rgba(13,110,253,.35) !important;
+            box-shadow: 0 .5rem 1rem rgba(0,0,0,.06);
+        }
+
+        .mini-book .title {
+            display: -webkit-box;
+            -webkit-line-clamp: 2; /* 2 dòng */
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            line-height: 1.2;
+        }
+
+        .mini-book .meta {
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 100%;
+        }
+</style>

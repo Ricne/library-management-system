@@ -1,0 +1,136 @@
+﻿@model LMS.Models.Entities.PhieuMuonSach
+@{
+    ViewData["Title"] = "Chi tiết phiếu";
+    var cccd = ViewBag.CCCD as string;
+    bool dangMuon = (Model.TrangThai ?? "").Contains("Đang");
+}
+
+<div class="container py-4" style="max-width:1050px;">
+    <div class="card shadow-sm border-0 overflow-hidden">
+
+        <div class="p-4 text-white" style="background: linear-gradient(135deg, #198754, #75b798);">
+            <div class="d-flex justify-content-between align-items-start gap-3 flex-wrap">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="rounded-circle d-flex align-items-center justify-content-center"
+                         style="width:56px;height:56px;background: rgba(255,255,255,.20);">
+                        <i class="fa-solid fa-receipt fa-lg"></i>
+                    </div>
+
+                    <div>
+                        <h4 class="fw-bold mb-1">Phiếu #@Model.SoPhieu</h4>
+                        <div class="opacity-75">
+                            Trạng thái:
+                            @if (dangMuon)
+                            {
+                                <span class="badge text-bg-warning">
+                                    <i class="fa-solid fa-hourglass-half me-1"></i>Đang mượn
+                                </span>
+                            }
+                            else
+                            {
+                                <span class="badge text-bg-success">
+                                    <i class="fa-solid fa-circle-check me-1"></i>Đã trả
+                                </span>
+                            }
+                        </div>
+                    </div>
+                </div>
+
+                <a class="btn btn-outline-light" href="/TraCuuPhieu?cccd=@cccd">
+                    <i class="fa-solid fa-arrow-left me-1"></i>Quay lại
+                </a>
+            </div>
+        </div>
+
+        <div class="card-body p-4">
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <div class="p-3 rounded-4 border h-100">
+                        <div class="fw-bold mb-2"><i class="fa-solid fa-id-card me-2 text-primary"></i>Thông tin độc giả</div>
+                        <div class="text-muted small mb-1">CCCD</div>
+                        <div class="fw-semibold mb-2">@Model.CCCD</div>
+
+                        <div class="text-muted small mb-1">Họ tên</div>
+                        <div class="fw-semibold mb-2">@Model.DocGia?.HoTen</div>
+
+                        <div class="text-muted small mb-1">Địa chỉ</div>
+                        <div class="fw-semibold">@Model.DocGia?.DiaChi</div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="p-3 rounded-4 border h-100">
+                        <div class="fw-bold mb-2"><i class="fa-solid fa-calendar-days me-2 text-primary"></i>Thời gian</div>
+
+                        <div class="text-muted small mb-1">Ngày mượn</div>
+                        <div class="fw-semibold mb-2">@Model.NgayMuon</div>
+
+                        <div class="text-muted small mb-1">Ngày trả</div>
+                        <div class="fw-semibold">@(Model.NgayTra?.ToString() ?? "-")</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-4">
+                <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
+                    <div class="fw-bold">
+                        <i class="fa-solid fa-book me-2 text-primary"></i>Danh sách sách mượn
+                    </div>
+                    <div class="text-muted">
+                        Tổng: <span class="badge text-bg-light border"><b>@(Model.ChiTiet?.Count ?? 0)</b> dòng</span>
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Sách</th>
+                                <th style="width:160px;" class="text-center">Số lượng mượn</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var ct in Model.ChiTiet)
+                            {
+                                <tr>
+                                    <td class="fw-semibold">@ct.Sach?.TenSach</td>
+                                    <td class="text-center">
+                                        <span class="badge text-bg-primary">@ct.SoLuongMuon</span>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+
+                @if (dangMuon)
+                {
+                    <hr />
+                    <form method="post" action="/TraCuuPhieu/Tra/@Model.SoPhieu?cccd=@cccd">
+                        @Html.AntiForgeryToken()
+                        <button type="button" class="btn btn-danger"
+                                onclick="confirmTra(this, '@Model.SoPhieu')">
+                            <i class="fa-solid fa-rotate-left me-1"></i>Trả phiếu này
+                        </button>
+                    </form>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function confirmTra(btn, soPhieu) {
+            const form = btn.closest('form');
+            Swal.fire({
+                title: 'Trả phiếu mượn?',
+                text: `Xác nhận trả phiếu #${soPhieu}?`,
+                icon: 'question',
+                showCancelButton: true,
+                confirmButtonText: 'Trả',
+                cancelButtonText: 'Hủy'
+            }).then((r) => { if (r.isConfirmed) form.submit(); });
+        }
+    </script>
+}

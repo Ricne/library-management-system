@@ -1,0 +1,1373 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\viewmodels\\admin\\dashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\viewmodels\\admin\\dashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\viewmodels\\nhaxuatban\\nhaxuatbanindexvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\viewmodels\\nhaxuatban\\nhaxuatbanindexvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\controllers\\chudecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:controllers\\chudecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\viewmodels\\admin\\adminloginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\viewmodels\\admin\\adminloginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\viewmodels\\sach\\sachformvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\viewmodels\\sach\\sachformvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\phieumuonsach\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\phieumuonsach\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\sachadmin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\sachadmin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\landing\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\landing\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\data\\lmsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:data\\lmsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\tacgia\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\tacgia\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\tacgia\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\tacgia\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\sach\\tracuu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\sach\\tracuu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\controllers\\sachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:controllers\\sachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\viewmodels\\sach\\sachtracuuitemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\viewmodels\\sach\\sachtracuuitemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\controllers\\sachadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:controllers\\sachadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\tracuuphieu\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\tracuuphieu\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\sachadmin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\sachadmin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\tracuuphieu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\tracuuphieu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\shared\\_pagination.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\shared\\_pagination.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\data\\adminseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:data\\adminseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\controllers\\phieumuonsachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:controllers\\phieumuonsachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\controllers\\nhaxuatbancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:controllers\\nhaxuatbancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\controllers\\landingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:controllers\\landingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\chude\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\chude\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\chude\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\chude\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\chude\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\chude\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\admin\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\admin\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\admin\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\admin\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\viewmodels\\sach\\sachtracuuvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\viewmodels\\sach\\sachtracuuvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\viewmodels\\sach\\sachlistitemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\viewmodels\\sach\\sachlistitemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\nhaxuatban\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\nhaxuatban\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\viewmodels\\sach\\sachindexvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\viewmodels\\sach\\sachindexvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\tacgia\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\tacgia\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\shared\\_paginationadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\shared\\_paginationadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\entities\\chude.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\entities\\chude.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\sachadmin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\sachadmin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\sachadmin\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\sachadmin\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\tacgia\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\tacgia\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\vitri\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\vitri\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\vitri\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\vitri\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\vitri\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\vitri\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\vitri\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\vitri\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\trasach\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\trasach\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\sach\\chitiet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\sach\\chitiet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\shared\\_bookminicard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\shared\\_bookminicard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\phieumuonsach\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\phieumuonsach\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\nhaxuatban\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\nhaxuatban\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\nhaxuatban\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\nhaxuatban\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\nhaxuatban\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\nhaxuatban\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\chude\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\chude\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\viewmodels\\chude\\chudeindexvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\viewmodels\\chude\\chudeindexvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\dangkymuon\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\dangkymuon\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\viewmodels\\shared\\paginationvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\viewmodels\\shared\\paginationvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\services\\interfaces\\iloanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:services\\interfaces\\iloanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\services\\implementations\\loanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:services\\implementations\\loanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\entities\\phieumuonsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\entities\\phieumuonsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\controllers\\dangkymuoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:controllers\\dangkymuoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\controllers\\vitricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:controllers\\vitricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\controllers\\tacgiacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:controllers\\tacgiacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\entities\\sach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\entities\\sach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\controllers\\trasachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:controllers\\trasachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\controllers\\tracuuphieucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:controllers\\tracuuphieucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\entities\\adminaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\entities\\adminaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\viewmodels\\muontra\\tracuuphieuvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\viewmodels\\muontra\\tracuuphieuvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\viewmodels\\muontra\\trasachvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\viewmodels\\muontra\\trasachvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\views\\dangkymuon\\phieu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:views\\dangkymuon\\phieu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\viewmodels\\muontra\\dangkymuonvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\viewmodels\\muontra\\dangkymuonvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\entities\\docgia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\entities\\docgia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\entities\\ct_pms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\entities\\ct_pms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\entities\\vitri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\entities\\vitri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\entities\\tacgia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\entities\\tacgia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|e:\\th\u1EF1c t\u1EADp\\project\\library_management_system\\lms\\models\\entities\\nhaxuatban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A657E6-EABE-474D-925D-10357A0FC91D}|LMS.csproj|solutionrelative:models\\entities\\nhaxuatban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DashboardController.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Controllers\\DashboardController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwGEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T15:02:13.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\PhieuMuonSach\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\PhieuMuonSach\\Index.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\PhieuMuonSach\\Index.cshtml",
+              "RelativeToolTip": "Views\\PhieuMuonSach\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T01:27:55.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SachFormVM.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\Sach\\SachFormVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\Sach\\SachFormVM.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\Sach\\SachFormVM.cs",
+              "RelativeToolTip": "Models\\ViewModels\\Sach\\SachFormVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:41:05.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminLoginVM.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\Admin\\AdminLoginVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\Admin\\AdminLoginVM.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\Admin\\AdminLoginVM.cs",
+              "RelativeToolTip": "Models\\ViewModels\\Admin\\AdminLoginVM.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T14:45:02.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChuDeController.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\ChuDeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ChuDeController.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\ChuDeController.cs",
+              "RelativeToolTip": "Controllers\\ChuDeController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAcwDoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:28:23.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NhaXuatBanIndexVM.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\NhaXuatBan\\NhaXuatBanIndexVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\NhaXuatBan\\NhaXuatBanIndexVM.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\NhaXuatBan\\NhaXuatBanIndexVM.cs",
+              "RelativeToolTip": "Models\\ViewModels\\NhaXuatBan\\NhaXuatBanIndexVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T03:33:48.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DashboardVM.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\Admin\\DashboardVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\Admin\\DashboardVM.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\Admin\\DashboardVM.cs",
+              "RelativeToolTip": "Models\\ViewModels\\Admin\\DashboardVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T02:07:42.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\SachAdmin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\SachAdmin\\Index.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\SachAdmin\\Index.cshtml",
+              "RelativeToolTip": "Views\\SachAdmin\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAADgvxIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:42:52.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAgwFQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T14:47:13.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T07:11:57.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Landing\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Landing\\Index.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Landing\\Index.cshtml",
+              "RelativeToolTip": "Views\\Landing\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T14:39:19.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T15:02:50.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYCAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T14:34:15.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\TacGia\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\TacGia\\Edit.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\TacGia\\Edit.cshtml",
+              "RelativeToolTip": "Views\\TacGia\\Edit.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAAEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:18:19.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\TacGia\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\TacGia\\Details.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\TacGia\\Details.cshtml",
+              "RelativeToolTip": "Views\\TacGia\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:18:34.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SachTraCuuItemVM.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\Sach\\SachTraCuuItemVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\Sach\\SachTraCuuItemVM.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\Sach\\SachTraCuuItemVM.cs",
+              "RelativeToolTip": "Models\\ViewModels\\Sach\\SachTraCuuItemVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T01:27:05.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LmsDbContext.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Data\\LmsDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\LmsDbContext.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Data\\LmsDbContext.cs",
+              "RelativeToolTip": "Data\\LmsDbContext.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAADwv0QAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T02:26:36.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SachController.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\SachController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SachController.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\SachController.cs",
+              "RelativeToolTip": "Controllers\\SachController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T01:15:40.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SachAdminController.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\SachAdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SachAdminController.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\SachAdminController.cs",
+              "RelativeToolTip": "Controllers\\SachAdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:42:08.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\TraCuuPhieu\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\TraCuuPhieu\\Details.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\TraCuuPhieu\\Details.cshtml",
+              "RelativeToolTip": "Views\\TraCuuPhieu\\Details.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAB0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T01:09:12.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\SachAdmin\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\SachAdmin\\Edit.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\SachAdmin\\Edit.cshtml",
+              "RelativeToolTip": "Views\\SachAdmin\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:44:21.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TraCuu.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Sach\\TraCuu.cshtml",
+              "RelativeDocumentMoniker": "Views\\Sach\\TraCuu.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Sach\\TraCuu.cshtml",
+              "RelativeToolTip": "Views\\Sach\\TraCuu.cshtml",
+              "ViewState": "AgIAAGEAAAAAAAAAAADgv28AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T01:24:42.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\TraCuuPhieu\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\TraCuuPhieu\\Index.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\TraCuuPhieu\\Index.cshtml",
+              "RelativeToolTip": "Views\\TraCuuPhieu\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T01:08:52.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_Pagination.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Shared\\_Pagination.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Pagination.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Shared\\_Pagination.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Pagination.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T01:26:44.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T02:27:25.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AdminSeed.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Data\\AdminSeed.cs",
+              "RelativeDocumentMoniker": "Data\\AdminSeed.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Data\\AdminSeed.cs",
+              "RelativeToolTip": "Data\\AdminSeed.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T14:33:42.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PhieuMuonSachController.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\PhieuMuonSachController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PhieuMuonSachController.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\PhieuMuonSachController.cs",
+              "RelativeToolTip": "Controllers\\PhieuMuonSachController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAgwBEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T01:27:09.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "NhaXuatBanController.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\NhaXuatBanController.cs",
+              "RelativeDocumentMoniker": "Controllers\\NhaXuatBanController.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\NhaXuatBanController.cs",
+              "RelativeToolTip": "Controllers\\NhaXuatBanController.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAqwHUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T01:34:28.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LandingController.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\LandingController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LandingController.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\LandingController.cs",
+              "RelativeToolTip": "Controllers\\LandingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T14:37:29.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T02:03:46.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\ChuDe\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\ChuDe\\Edit.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\ChuDe\\Edit.cshtml",
+              "RelativeToolTip": "Views\\ChuDe\\Edit.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:29:58.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\ChuDe\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\ChuDe\\Details.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\ChuDe\\Details.cshtml",
+              "RelativeToolTip": "Views\\ChuDe\\Details.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAFkAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:30:15.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\ChuDe\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\ChuDe\\Create.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\ChuDe\\Create.cshtml",
+              "RelativeToolTip": "Views\\ChuDe\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:29:38.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Admin\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Login.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Admin\\Login.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T15:01:26.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Admin\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\AccessDenied.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Admin\\AccessDenied.cshtml",
+              "RelativeToolTip": "Views\\Admin\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T15:01:51.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SachTraCuuVM.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\Sach\\SachTraCuuVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\Sach\\SachTraCuuVM.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\Sach\\SachTraCuuVM.cs",
+              "RelativeToolTip": "Models\\ViewModels\\Sach\\SachTraCuuVM.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAwwBQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T01:13:00.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SachListItemVM.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\Sach\\SachListItemVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\Sach\\SachListItemVM.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\Sach\\SachListItemVM.cs",
+              "RelativeToolTip": "Models\\ViewModels\\Sach\\SachListItemVM.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:41:26.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T08:35:41.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T08:35:38.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\NhaXuatBan\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\NhaXuatBan\\Create.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\NhaXuatBan\\Create.cshtml",
+              "RelativeToolTip": "Views\\NhaXuatBan\\Create.cshtml",
+              "ViewState": "AgIAADUAAAAAAAAAAADwvzsAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T01:35:39.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SachIndexVM.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\Sach\\SachIndexVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\Sach\\SachIndexVM.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\Sach\\SachIndexVM.cs",
+              "RelativeToolTip": "Models\\ViewModels\\Sach\\SachIndexVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:41:44.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\TacGia\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\TacGia\\Create.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\TacGia\\Create.cshtml",
+              "RelativeToolTip": "Views\\TacGia\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:18:03.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\SachAdmin\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\SachAdmin\\Details.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\SachAdmin\\Details.cshtml",
+              "RelativeToolTip": "Views\\SachAdmin\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:44:49.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "_PaginationAdmin.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Shared\\_PaginationAdmin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_PaginationAdmin.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Shared\\_PaginationAdmin.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_PaginationAdmin.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:43:35.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\SachAdmin\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\SachAdmin\\Create.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\SachAdmin\\Create.cshtml",
+              "RelativeToolTip": "Views\\SachAdmin\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:44:00.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ChuDe.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\Entities\\ChuDe.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\ChuDe.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\Entities\\ChuDe.cs",
+              "RelativeToolTip": "Models\\Entities\\ChuDe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T14:29:16.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-16T15:06:41.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\TacGia\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\TacGia\\Index.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\TacGia\\Index.cshtml",
+              "RelativeToolTip": "Views\\TacGia\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:17:37.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\ViTri\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\ViTri\\Index.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\ViTri\\Index.cshtml",
+              "RelativeToolTip": "Views\\ViTri\\Index.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:32:37.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\ViTri\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\ViTri\\Edit.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\ViTri\\Edit.cshtml",
+              "RelativeToolTip": "Views\\ViTri\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:33:15.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\ViTri\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\ViTri\\Details.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\ViTri\\Details.cshtml",
+              "RelativeToolTip": "Views\\ViTri\\Details.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:33:35.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\ViTri\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\ViTri\\Create.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\ViTri\\Create.cshtml",
+              "RelativeToolTip": "Views\\ViTri\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:32:56.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\TraSach\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\TraSach\\Index.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\TraSach\\Index.cshtml",
+              "RelativeToolTip": "Views\\TraSach\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T01:02:28.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T07:11:53.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ChiTiet.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Sach\\ChiTiet.cshtml",
+              "RelativeDocumentMoniker": "Views\\Sach\\ChiTiet.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Sach\\ChiTiet.cshtml",
+              "RelativeToolTip": "Views\\Sach\\ChiTiet.cshtml",
+              "ViewState": "AgIAAE0AAAAAAAAAAADgv0wAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T01:17:10.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "_BookMiniCard.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Shared\\_BookMiniCard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_BookMiniCard.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\Shared\\_BookMiniCard.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_BookMiniCard.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAADwv1UAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T01:38:12.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\PhieuMuonSach\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\PhieuMuonSach\\Details.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\PhieuMuonSach\\Details.cshtml",
+              "RelativeToolTip": "Views\\PhieuMuonSach\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T01:28:13.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\NhaXuatBan\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\NhaXuatBan\\Index.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\NhaXuatBan\\Index.cshtml",
+              "RelativeToolTip": "Views\\NhaXuatBan\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T01:35:19.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\NhaXuatBan\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\NhaXuatBan\\Edit.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\NhaXuatBan\\Edit.cshtml",
+              "RelativeToolTip": "Views\\NhaXuatBan\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T01:35:57.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\NhaXuatBan\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\NhaXuatBan\\Details.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\NhaXuatBan\\Details.cshtml",
+              "RelativeToolTip": "Views\\NhaXuatBan\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T01:36:22.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\ChuDe\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\ChuDe\\Index.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\ChuDe\\Index.cshtml",
+              "RelativeToolTip": "Views\\ChuDe\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:29:13.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "ChuDeIndexVM.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\ChuDe\\ChuDeIndexVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\ChuDe\\ChuDeIndexVM.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\ChuDe\\ChuDeIndexVM.cs",
+              "RelativeToolTip": "Models\\ViewModels\\ChuDe\\ChuDeIndexVM.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA3wA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T03:13:52.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\DangKyMuon\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\DangKyMuon\\Index.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\DangKyMuon\\Index.cshtml",
+              "RelativeToolTip": "Views\\DangKyMuon\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T00:59:16.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "PaginationVM.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\Shared\\PaginationVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\Shared\\PaginationVM.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\Shared\\PaginationVM.cs",
+              "RelativeToolTip": "Models\\ViewModels\\Shared\\PaginationVM.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T01:25:29.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ILoanService.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Services\\Interfaces\\ILoanService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ILoanService.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Services\\Interfaces\\ILoanService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ILoanService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T00:57:04.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "LoanService.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Services\\Implementations\\LoanService.cs",
+              "RelativeDocumentMoniker": "Services\\Implementations\\LoanService.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Services\\Implementations\\LoanService.cs",
+              "RelativeToolTip": "Services\\Implementations\\LoanService.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAgwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T00:57:45.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "PhieuMuonSach.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\Entities\\PhieuMuonSach.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\PhieuMuonSach.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\Entities\\PhieuMuonSach.cs",
+              "RelativeToolTip": "Models\\Entities\\PhieuMuonSach.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T14:29:57.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "DangKyMuonController.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\DangKyMuonController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DangKyMuonController.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\DangKyMuonController.cs",
+              "RelativeToolTip": "Controllers\\DangKyMuonController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAgwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T00:58:35.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "ViTriController.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\ViTriController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ViTriController.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\ViTriController.cs",
+              "RelativeToolTip": "Controllers\\ViTriController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAwwE8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:31:57.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "TacGiaController.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\TacGiaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TacGiaController.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\TacGiaController.cs",
+              "RelativeToolTip": "Controllers\\TacGiaController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAwwCwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T14:59:05.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Sach.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\Entities\\Sach.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Sach.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\Entities\\Sach.cs",
+              "RelativeToolTip": "Models\\Entities\\Sach.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T14:29:46.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "TraSachController.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\TraSachController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TraSachController.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\TraSachController.cs",
+              "RelativeToolTip": "Controllers\\TraSachController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T00:59:51.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "TraCuuPhieuController.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\TraCuuPhieuController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TraCuuPhieuController.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Controllers\\TraCuuPhieuController.cs",
+              "RelativeToolTip": "Controllers\\TraCuuPhieuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T01:08:23.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "AdminAccount.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\Entities\\AdminAccount.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\AdminAccount.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\Entities\\AdminAccount.cs",
+              "RelativeToolTip": "Models\\Entities\\AdminAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T14:30:49.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Phieu.cshtml",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\DangKyMuon\\Phieu.cshtml",
+              "RelativeDocumentMoniker": "Views\\DangKyMuon\\Phieu.cshtml",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Views\\DangKyMuon\\Phieu.cshtml",
+              "RelativeToolTip": "Views\\DangKyMuon\\Phieu.cshtml",
+              "ViewState": "AgIAACIAAAAAAAAAAADwvzAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T00:59:33.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "TraCuuPhieuVM.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\MuonTra\\TraCuuPhieuVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\MuonTra\\TraCuuPhieuVM.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\MuonTra\\TraCuuPhieuVM.cs",
+              "RelativeToolTip": "Models\\ViewModels\\MuonTra\\TraCuuPhieuVM.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAqwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T01:08:04.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "TraSachVM.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\MuonTra\\TraSachVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\MuonTra\\TraSachVM.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\MuonTra\\TraSachVM.cs",
+              "RelativeToolTip": "Models\\ViewModels\\MuonTra\\TraSachVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T01:01:06.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "DangKyMuonVM.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\MuonTra\\DangKyMuonVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\MuonTra\\DangKyMuonVM.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\ViewModels\\MuonTra\\DangKyMuonVM.cs",
+              "RelativeToolTip": "Models\\ViewModels\\MuonTra\\DangKyMuonVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T00:53:33.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "DocGia.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\Entities\\DocGia.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\DocGia.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\Entities\\DocGia.cs",
+              "RelativeToolTip": "Models\\Entities\\DocGia.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T14:20:13.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "CT_PMS.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\Entities\\CT_PMS.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\CT_PMS.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\Entities\\CT_PMS.cs",
+              "RelativeToolTip": "Models\\Entities\\CT_PMS.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T14:30:10.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "ViTri.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\Entities\\ViTri.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\ViTri.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\Entities\\ViTri.cs",
+              "RelativeToolTip": "Models\\Entities\\ViTri.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T14:29:35.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "TacGia.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\Entities\\TacGia.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\TacGia.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\Entities\\TacGia.cs",
+              "RelativeToolTip": "Models\\Entities\\TacGia.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T14:29:04.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "NhaXuatBan.cs",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\Entities\\NhaXuatBan.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\NhaXuatBan.cs",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\Models\\Entities\\NhaXuatBan.cs",
+              "RelativeToolTip": "Models\\Entities\\NhaXuatBan.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T14:28:52.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\TH\u1EF0C T\u1EACP\\Project\\Library_management_system\\LMS\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-15T02:14:27.641Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+﻿@model LMS.Models.Entities.ViTri
+@{
+    ViewData["Title"] = "Chi tiết vị trí";
+    var display = $"D{Model.SoDay} - N{Model.SoNgan} - K{Model.SoKe}";
+}
+
+<div class="container py-4" style="max-width:820px;">
+    <div class="card shadow-sm border-0 overflow-hidden">
+
+        <div class="p-4 text-white" style="background: linear-gradient(135deg, #20c997, #198754);">
+            <div class="d-flex justify-content-between align-items-start gap-3 flex-wrap">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="rounded-circle d-flex align-items-center justify-content-center"
+                         style="width:56px;height:56px;background: rgba(255,255,255,.20);">
+                        <i class="fa-solid fa-circle-info fa-lg"></i>
+                    </div>
+
+                    <div>
+                        <h4 class="fw-bold mb-1">Chi tiết vị trí</h4>
+                        <div class="opacity-75">Mã vị trí: <b>#@Model.MaVT</b></div>
+                    </div>
+                </div>
+
+                <div class="d-flex gap-2 flex-wrap">
+                    <a class="btn btn-outline-light" href="/ViTri/Edit/@Model.MaVT">
+                        <i class="fa-solid fa-pen me-1"></i>Sửa
+                    </a>
+                    <a class="btn btn-light" href="/ViTri">
+                        <i class="fa-solid fa-arrow-left me-1"></i>Quay lại
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-body p-4">
+            <div class="row g-3">
+                <div class="col-md-8">
+                    <dl class="row mb-0">
+                        <dt class="col-sm-4 text-muted">Số dãy</dt>
+                        <dd class="col-sm-8 fw-semibold">@Model.SoDay</dd>
+
+                        <dt class="col-sm-4 text-muted">Số ngăn</dt>
+                        <dd class="col-sm-8 fw-semibold">@Model.SoNgan</dd>
+
+                        <dt class="col-sm-4 text-muted">Số kệ</dt>
+                        <dd class="col-sm-8 fw-semibold">@Model.SoKe</dd>
+                    </dl>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="p-3 rounded-4 border bg-light h-100">
+                        <div class="text-muted small mb-2">
+                            <i class="fa-solid fa-eye me-1"></i>Hiển thị
+                        </div>
+                        <div class="d-flex align-items-center gap-2">
+                            <span class="badge text-bg-primary fs-6">@display</span>
+                        </div>
+                        <div class="text-muted small mt-2">
+                            Dạng: <b>Dãy - Ngăn - Kệ</b>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-4" />
+
+            <div class="d-flex gap-2 flex-wrap">
+                <a class="btn btn-outline-warning" href="/ViTri/Edit/@Model.MaVT">
+                    <i class="fa-solid fa-pen me-1"></i>Sửa
+                </a>
+                <a class="btn btn-outline-secondary" href="/ViTri">
+                    <i class="fa-solid fa-arrow-left me-1"></i>Quay lại
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

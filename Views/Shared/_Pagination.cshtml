@@ -1,0 +1,53 @@
+﻿@model LMS.Models.ViewModels.Shared.PaginationVM
+
+@if (Model.TotalPages > 1)
+{
+    string BuildUrl(int p)
+    {
+        var q = string.IsNullOrWhiteSpace(Model.Query) ? "" : $"&q={Uri.EscapeDataString(Model.Query)}";
+        return $"{Model.BaseUrl}?page={p}&pageSize={Model.PageSize}{q}";
+    }
+
+    <nav>
+        <ul class="pagination justify-content-center">
+
+            <li class="page-item @(Model.Page <= 1 ? "disabled" : "")">
+                <a class="page-link" href="@(Model.Page <= 1 ? "#" : BuildUrl(Model.Page - 1))">«</a>
+            </li>
+
+            @{
+                int start = Math.Max(1, Model.Page - 2);
+                int end = Math.Min(Model.TotalPages, Model.Page + 2);
+
+                if (start > 1)
+                {
+                    <li class="page-item"><a class="page-link" href="@BuildUrl(1)">1</a></li>
+                    if (start > 2)
+                    {
+                        <li class="page-item disabled"><span class="page-link">...</span></li>
+                    }
+                }
+
+                for (int i = start; i <= end; i++)
+                {
+                    <li class="page-item @(i == Model.Page ? "active" : "")">
+                        <a class="page-link" href="@BuildUrl(i)">@i</a>
+                    </li>
+                }
+
+                if (end < Model.TotalPages)
+                {
+                    if (end < Model.TotalPages - 1)
+                    {
+                        <li class="page-item disabled"><span class="page-link">...</span></li>
+                    }
+                    <li class="page-item"><a class="page-link" href="@BuildUrl(Model.TotalPages)">@Model.TotalPages</a></li>
+                }
+            }
+
+            <li class="page-item @(Model.Page >= Model.TotalPages ? "disabled" : "")">
+                <a class="page-link" href="@(Model.Page >= Model.TotalPages ? "#" : BuildUrl(Model.Page + 1))">»</a>
+            </li>
+        </ul>
+    </nav>
+}

@@ -1,0 +1,63 @@
+﻿@model LMS.Models.Entities.TacGia
+@{
+    ViewData["Title"] = "Chi tiết tác giả";
+}
+
+<div class="container py-4" style="max-width:720px;">
+    <div class="card shadow-sm border-0 overflow-hidden">
+
+        <div class="p-4 text-white" style="background: linear-gradient(135deg, #0d6efd, #6ea8fe);">
+            <div class="d-flex justify-content-between align-items-start gap-3 flex-wrap">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="rounded-circle d-flex align-items-center justify-content-center"
+                         style="width:56px;height:56px;background: rgba(255,255,255,.20);">
+                        <i class="fa-solid fa-circle-info fa-lg"></i>
+                    </div>
+
+                    <div>
+                        <h4 class="fw-bold mb-1">Chi tiết Tác Giả</h4>
+                        <div class="opacity-75">Thông tin tác giả trong hệ thống</div>
+                    </div>
+                </div>
+
+                <a class="btn btn-outline-light" href="/TacGia">
+                    <i class="fa-solid fa-arrow-left me-1"></i>Quay lại
+                </a>
+            </div>
+        </div>
+
+        <div class="card-body p-4">
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="p-3 rounded-4 border h-100">
+                        <div class="text-muted small mb-1">
+                            <i class="fa-solid fa-hashtag me-1"></i>Mã tác giả
+                        </div>
+                        <div class="fw-semibold">
+                            <span class="badge text-bg-light border">#@Model.MaTG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-8">
+                    <div class="p-3 rounded-4 border h-100">
+                        <div class="text-muted small mb-1">
+                            <i class="fa-solid fa-user-pen me-1"></i>Tên tác giả
+                        </div>
+                        <div class="fw-semibold fs-5">@Model.TenTG</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2 mt-4">
+                <a class="btn btn-outline-warning" href="/TacGia/Edit/@Model.MaTG">
+                    <i class="fa-solid fa-pen me-1"></i>Sửa
+                </a>
+
+                <a class="btn btn-outline-secondary" href="/TacGia">
+                    <i class="fa-solid fa-list me-1"></i>Danh sách
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

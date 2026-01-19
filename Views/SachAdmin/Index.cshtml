@@ -1,0 +1,214 @@
+﻿@model LMS.Models.ViewModels.Sach.SachIndexVM
+@{
+    ViewData["Title"] = "Quản lý Sách";
+}
+
+<div class="container py-4" style="max-width: 1200px;">
+
+    <div class="card shadow-sm border-0 overflow-hidden mb-3">
+        <div class="p-4 text-white" style="background: linear-gradient(135deg, #212529, #6c757d);">
+            <div class="d-flex align-items-center justify-content-between gap-3 flex-wrap">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="rounded-circle d-flex align-items-center justify-content-center"
+                         style="width:56px;height:56px;background: rgba(255,255,255,.20);">
+                        <i class="fa-solid fa-book fa-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="fw-bold mb-1">Quản lý Sách</h3>
+                        <div class="opacity-75">Tìm kiếm & phân trang (server-side)</div>
+                    </div>
+                </div>
+
+                <div class="d-flex gap-2">
+                    <a class="btn btn-light" href="/SachAdmin/Create">
+                        <i class="fa-solid fa-plus me-1"></i>Thêm sách
+                    </a>
+                </div>
+            </div>
+
+            <form method="get" class="mt-3">
+                <div class="row g-2 align-items-center">
+                    <div class="col-lg-7">
+                        <div class="input-group">
+                            <span class="input-group-text bg-light">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </span>
+                            <input name="q" value="@Model.Q" class="form-control"
+                                   placeholder="Tìm theo tên sách / tác giả / NXB / chủ đề / ngôn ngữ..." />
+                        </div>
+                    </div>
+
+                    <div class="col-lg-2">
+                        <select class="form-select" name="pageSize">
+                            @{
+                                int[] sizes = new[] { 5, 10, 20, 50 };
+                                foreach (var s in sizes)
+                                {
+                                    <option value="@s" selected="@(Model.PageSize == s)">@s / trang</option>
+                                }
+                            }
+                        </select>
+                    </div>
+
+                    <div class="col-lg-2 d-grid">
+                        <button class="btn btn-light" type="submit">
+                            <i class="fa-solid fa-filter me-1"></i>Lọc
+                        </button>
+                    </div>
+
+                    <div class="col-lg-1 d-grid">
+                        <a class="btn btn-outline-light" href="/SachAdmin" title="Reset">
+                            <i class="fa-solid fa-rotate-left"></i>
+                        </a>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <div class="card-body p-3 p-md-4">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div class="text-muted">
+                    Tổng: <span class="badge text-bg-light border"><b>@Model.TotalItems</b> sách</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card shadow-sm border-0">
+        <div class="card-body table-responsive">
+            <table class="table table-hover align-middle mb-0">
+                <thead class="table-light">
+                    <tr>
+                        <th style="width:80px;">Mã</th>
+                        <th>Sách</th>
+                        <th style="width:180px;">NXB</th>
+                        <th style="width:160px;">Tác giả</th>
+                        <th style="width:140px;">Chủ đề</th>
+                        <th style="width:140px;">Vị trí</th>
+                        <th style="width:90px;" class="text-center">SL</th>
+                        <th style="width:220px;" class="text-end">Thao tác</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    @foreach (var s in Model.Items)
+                    {
+                        var img = string.IsNullOrWhiteSpace(s.HinhAnh) ? null : Url.Content("~/images/" + s.HinhAnh);
+
+                        <tr>
+                            <td class="fw-semibold">#@s.MaSach</td>
+
+                            <td class="fw-semibold">
+                                <div class="d-flex align-items-center gap-2">
+                                    <div class="bg-light rounded overflow-hidden d-flex align-items-center justify-content-center"
+                                         style="width:56px;height:40px;border:1px solid rgba(0,0,0,.06);">
+                                        @if (img != null)
+                                        {
+                                            <img src="@img" style="width:100%;height:100%;object-fit:cover;" />
+                                        }
+                                        else
+                                        {
+                                            <i class="fa-regular fa-image text-muted"></i>
+                                        }
+                                    </div>
+
+                                    <div>
+                                        <div class="book-title" title="@s.TenSach">@s.TenSach</div>
+                                        @if (!string.IsNullOrWhiteSpace(s.NgonNgu))
+                                        {
+                                            <div class="text-muted small">
+                                                <i class="fa-solid fa-language me-1"></i>@s.NgonNgu
+                                            </div>
+                                        }
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td>@s.TenNXB</td>
+                            <td>@s.TenTG</td>
+                            <td>@(s.TenChuDe ?? "-")</td>
+                            <td>@(s.ViTriText ?? "-")</td>
+
+                            <td class="text-center">
+                                @if (s.SoLuong > 0)
+                                {
+                                    <span class="badge text-bg-success">@s.SoLuong</span>
+                                }
+                                else
+                                {
+                                    <span class="badge text-bg-secondary">0</span>
+                                }
+                            </td>
+
+                            <td class="text-end">
+                                <div class="btn-group" role="group">
+                                    <a class="btn btn-sm btn-outline-primary" href="/SachAdmin/Details/@s.MaSach" title="Chi tiết">
+                                        <i class="fa-solid fa-circle-info"></i>
+                                    </a>
+
+                                    <a class="btn btn-sm btn-outline-warning" href="/SachAdmin/Edit/@s.MaSach" title="Sửa">
+                                        <i class="fa-solid fa-pen"></i>
+                                    </a>
+
+                                    <form class="d-inline" method="post" action="/SachAdmin/Delete/@s.MaSach">
+                                        @Html.AntiForgeryToken()
+                                        <button type="button" class="btn btn-sm btn-outline-danger"
+                                                onclick="confirmDelete(this, '@s.TenSach')" title="Xóa">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+
+            <!-- Footer pagination -->
+            <div class="d-flex justify-content-between align-items-center mt-3 flex-wrap gap-2">
+                <div class="text-muted">
+                    Trang <b>@Model.Page</b> / <b>@Model.TotalPages</b>
+                </div>
+
+                <partial name="~/Views/Shared/_PaginationAdmin.cshtml"
+                         model="@(new LMS.Models.ViewModels.Shared.PaginationVM
+                         {
+                             Page = Model.Page,
+                             TotalPages = Model.TotalPages,
+                             Query = Model.Q,
+                             PageSize = Model.PageSize,
+                             BaseUrl = "/SachAdmin"
+                         })" />
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .book-title {
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        line-height: 1.25;
+        max-width: 520px;
+    }
+</style>
+
+@section Scripts {
+    <script>
+        function confirmDelete(btn, name) {
+            const form = btn.closest('form');
+            Swal.fire({
+                title: 'Xóa sách?',
+                text: `Bạn chắc chắn muốn xóa: ${name}?`,
+                icon: 'warning',
+                showCancelButton: true,
+                confirmButtonText: 'Xóa',
+                cancelButtonText: 'Hủy'
+            }).then((result) => {
+                if (result.isConfirmed) form.submit();
+            });
+        }
+    </script>
+}

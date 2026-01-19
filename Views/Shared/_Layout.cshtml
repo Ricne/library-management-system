@@ -1,0 +1,539 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@(ViewData["Title"] ?? "LMS") - Library Management System</title>
+    <link rel="icon" type="image/x-icon" href="~/favicon.ico" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+
+    <style>
+        body {
+            background: #f6f7fb;
+        }
+
+        .app {
+            min-height: 100vh;
+            display: flex;
+        }
+
+        .sidebar {
+            width: 280px;
+            background: #ffffff;
+            border-right: 1px solid rgba(0,0,0,.08);
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            overflow-y: auto;
+            transition: width .22s ease;
+        }
+
+        .sidebar-header {
+            padding: 18px 18px 14px 18px;
+            border-bottom: 1px solid rgba(0,0,0,.06);
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .brand-badge {
+            width: 40px;
+            height: 40px;
+            border-radius: 14px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: #0d6efd1a;
+            flex: 0 0 auto;
+        }
+
+        .brand-title {
+            font-weight: 800;
+            letter-spacing: .2px;
+            line-height: 1.1;
+        }
+
+        .brand-sub {
+            font-size: .85rem;
+            color: #6c757d;
+        }
+
+        .sidebar-nav {
+            padding: 12px;
+        }
+
+        .nav-section {
+            font-size: .75rem;
+            text-transform: uppercase;
+            letter-spacing: .08em;
+            color: #6c757d;
+            padding: 12px 10px 6px;
+        }
+
+        .side-link {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 12px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: #212529;
+            transition: background .15s ease, transform .15s ease;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+            .side-link:hover {
+                background: rgba(13,110,253,.08);
+                transform: translateY(-1px);
+            }
+
+            .side-link i {
+                width: 20px;
+                text-align: center;
+                color: #0d6efd;
+                flex: 0 0 auto;
+            }
+
+            .side-link.active {
+                background: rgba(13,110,253,.12);
+                color: #0d6efd;
+            }
+
+        .content {
+            flex: 1;
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .topbar {
+            background: #fff;
+            border-bottom: 1px solid rgba(0,0,0,.06);
+        }
+
+        .btn-sidebar {
+            border-radius: 12px;
+        }
+
+        @@media (max-width: 991.98px) {
+            .sidebar {
+                display: none;
+            }
+        }
+
+        .app.collapsed .sidebar {
+            width: 84px;
+        }
+
+        .app.collapsed .brand-title,
+        .app.collapsed .brand-sub,
+        .app.collapsed .nav-section,
+        .app.collapsed .side-link span,
+        .app.collapsed .sidebar-header .badge,
+        .app.collapsed .sidebar-header .btn {
+            display: none !important;
+        }
+
+        .app.collapsed .sidebar-header {
+            padding: 18px 12px 14px 12px;
+        }
+
+        .app.collapsed .brand {
+            justify-content: center;
+        }
+
+        .app.collapsed .sidebar-nav {
+            padding: 12px 10px;
+        }
+
+        .app.collapsed .side-link {
+            justify-content: center;
+            padding: 10px 10px;
+        }
+
+            .app.collapsed .side-link i {
+                width: 22px;
+            }
+
+        .side-link[data-tip] {
+            position: relative;
+        }
+
+        .app.collapsed .side-link[data-tip]:hover::after {
+            content: attr(data-tip);
+            position: absolute;
+            left: 72px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: #111827;
+            color: #fff;
+            padding: 6px 10px;
+            border-radius: 10px;
+            font-size: 12px;
+            white-space: nowrap;
+            box-shadow: 0 .5rem 1rem rgba(0,0,0,.15);
+            z-index: 2000;
+        }
+
+        .select2-container .select2-selection--single {
+            height: calc(2.5rem + 2px);
+            border-radius: .6rem;
+            display: flex;
+            align-items: center;
+            padding: .375rem .75rem;
+            border: 1px solid var(--bs-border-color);
+        }
+
+        .select2-selection__rendered {
+            padding-left: 0 !important;
+        }
+
+        .select2-dropdown {
+            border-radius: .75rem;
+            border: 1px solid var(--bs-border-color);
+        }
+
+        #btnTop {
+            position: fixed;
+            right: 18px;
+            bottom: 18px;
+            width: 44px;
+            height: 44px;
+            border-radius: 999px;
+            display: none;
+            z-index: 1030;
+        }
+
+        footer.footer {
+            background: #fff;
+        }
+    </style>
+</head>
+
+<body>
+    @{
+        var controller = ViewContext.RouteData.Values["controller"]?.ToString() ?? "";
+        bool isAdmin = User.Identity?.IsAuthenticated == true && User.IsInRole("Admin");
+        bool isLanding = controller == "Landing";
+
+        bool isSach = controller == "Sach";
+        bool isTraCuuPhieu = controller == "TraCuuPhieu";
+
+        bool isDashboard = controller == "Dashboard";
+        bool isSachAdmin = controller == "SachAdmin";
+        bool isPhieuMuonSach = controller == "PhieuMuonSach";
+        bool isNhaXuatBan = controller == "NhaXuatBan";
+        bool isTacGia = controller == "TacGia";
+        bool isChuDe = controller == "ChuDe";
+        bool isViTri = controller == "ViTri";
+    }
+
+    @if (isAdmin)
+    {
+        <div class="app" id="adminApp">
+
+            <aside class="sidebar">
+                <div class="sidebar-header">
+                    <a class="brand" asp-controller="Landing" asp-action="Index">
+                        <span class="brand-badge">
+                            <i class="fa-solid fa-book text-primary"></i>
+                        </span>
+                        <span>
+                            <div class="brand-title">Library MS</div>
+                            <div class="brand-sub">Admin Panel</div>
+                        </span>
+                    </a>
+
+                    <div class="mt-3 d-flex align-items-center justify-content-between">
+                        <span class="badge text-bg-success">
+                            <i class="fa-solid fa-user-shield me-1"></i>Admin
+                        </span>
+
+                        <a class="btn btn-outline-danger btn-sm" href="/Admin/Logout">
+                            <i class="fa-solid fa-right-from-bracket me-1"></i>Logout
+                        </a>
+                    </div>
+                </div>
+
+                <div class="sidebar-nav">
+                    <div class="nav-section">Tổng quan</div>
+                    <a class="side-link @(isDashboard ? "active" : "")" data-tip="Dashboard"
+                       asp-controller="Dashboard" asp-action="Index">
+                        <i class="fa-solid fa-gauge-high"></i><span>Dashboard</span>
+                    </a>
+
+                    <div class="nav-section">Nghiệp vụ</div>
+                    <a class="side-link @(isSachAdmin ? "active" : "")" data-tip="Quản lý sách"
+                       asp-controller="SachAdmin" asp-action="Index">
+                        <i class="fa-solid fa-book"></i><span>Quản lý sách</span>
+                    </a>
+
+                    <a class="side-link @(isPhieuMuonSach ? "active" : "")" data-tip="Phiếu mượn"
+                       asp-controller="PhieuMuonSach" asp-action="Index">
+                        <i class="fa-solid fa-receipt"></i><span>Phiếu mượn</span>
+                    </a>
+
+                    <div class="nav-section">Danh mục</div>
+                    <a class="side-link @(isNhaXuatBan ? "active" : "")" data-tip="Nhà xuất bản"
+                       asp-controller="NhaXuatBan" asp-action="Index">
+                        <i class="fa-solid fa-building"></i><span>Nhà xuất bản</span>
+                    </a>
+
+                    <a class="side-link @(isTacGia ? "active" : "")" data-tip="Tác giả"
+                       asp-controller="TacGia" asp-action="Index">
+                        <i class="fa-solid fa-pen-nib"></i><span>Tác giả</span>
+                    </a>
+
+                    <a class="side-link @(isChuDe ? "active" : "")" data-tip="Chủ đề"
+                       asp-controller="ChuDe" asp-action="Index">
+                        <i class="fa-solid fa-tags"></i><span>Chủ đề</span>
+                    </a>
+
+                    <a class="side-link @(isViTri ? "active" : "")" data-tip="Vị trí"
+                       asp-controller="ViTri" asp-action="Index">
+                        <i class="fa-solid fa-location-dot"></i><span>Vị trí</span>
+                    </a>
+                </div>
+            </aside>
+
+            <div class="content">
+                <div class="topbar">
+                    <div class="container-fluid py-2 d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center gap-2">
+                            <button class="btn btn-outline-secondary btn-sm btn-sidebar d-lg-none"
+                                    type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileSidebar">
+                                <i class="fa-solid fa-bars"></i>
+                            </button>
+
+                            <button id="btnToggleSidebar" class="btn btn-outline-secondary btn-sm btn-sidebar d-none d-lg-inline"
+                                    type="button" title="Thu gọn/Mở rộng">
+                                <i class="fa-solid fa-bars-staggered"></i>
+                            </button>
+
+                            <div class="fw-semibold text-muted ms-1">
+                                @(ViewData["Title"] ?? "LMS")
+                            </div>
+                        </div>
+
+                        <a class="btn btn-outline-danger btn-sm d-lg-none" href="/Admin/Logout">
+                            <i class="fa-solid fa-right-from-bracket me-1"></i>Logout
+                        </a>
+                    </div>
+                </div>
+
+                <main class="container py-3">
+                    @RenderBody()
+                </main>
+
+                <footer class="footer border-top mt-auto">
+                    <div class="container py-3 d-flex justify-content-between text-muted small">
+                        <div>© @DateTime.Now.Year - LMS</div>
+                        <div><i class="fa-solid fa-shield-halved me-1"></i>Library Management System</div>
+                    </div>
+                </footer>
+            </div>
+        </div>
+
+        <div class="offcanvas offcanvas-start d-lg-none" tabindex="-1" id="mobileSidebar">
+            <div class="offcanvas-header">
+                <div>
+                    <div class="fw-bold">Library MS</div>
+                    <div class="text-muted small">Admin Panel</div>
+                </div>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+            </div>
+
+            <div class="offcanvas-body p-2">
+                <div class="p-2">
+                    <div class="nav-section">Tổng quan</div>
+                    <a class="side-link @(isDashboard ? "active" : "")" asp-controller="Dashboard" asp-action="Index" data-bs-dismiss="offcanvas">
+                        <i class="fa-solid fa-gauge-high"></i><span>Dashboard</span>
+                    </a>
+
+                    <div class="nav-section">Nghiệp vụ</div>
+                    <a class="side-link @(isSachAdmin ? "active" : "")" asp-controller="SachAdmin" asp-action="Index" data-bs-dismiss="offcanvas">
+                        <i class="fa-solid fa-book"></i><span>Quản lý sách</span>
+                    </a>
+
+                    <a class="side-link @(isPhieuMuonSach ? "active" : "")" asp-controller="PhieuMuonSach" asp-action="Index" data-bs-dismiss="offcanvas">
+                        <i class="fa-solid fa-receipt"></i><span>Phiếu mượn</span>
+                    </a>
+
+                    <div class="nav-section">Danh mục</div>
+                    <a class="side-link @(isNhaXuatBan ? "active" : "")" asp-controller="NhaXuatBan" asp-action="Index" data-bs-dismiss="offcanvas">
+                        <i class="fa-solid fa-building"></i><span>Nhà xuất bản</span>
+                    </a>
+
+                    <a class="side-link @(isTacGia ? "active" : "")" asp-controller="TacGia" asp-action="Index" data-bs-dismiss="offcanvas">
+                        <i class="fa-solid fa-pen-nib"></i><span>Tác giả</span>
+                    </a>
+
+                    <a class="side-link @(isChuDe ? "active" : "")" asp-controller="ChuDe" asp-action="Index" data-bs-dismiss="offcanvas">
+                        <i class="fa-solid fa-tags"></i><span>Chủ đề</span>
+                    </a>
+
+                    <a class="side-link @(isViTri ? "active" : "")" asp-controller="ViTri" asp-action="Index" data-bs-dismiss="offcanvas">
+                        <i class="fa-solid fa-location-dot"></i><span>Vị trí</span>
+                    </a>
+
+                    <a class="btn btn-outline-danger w-100 mt-3" href="/Admin/Logout">
+                        <i class="fa-solid fa-right-from-bracket me-1"></i>Logout
+                    </a>
+                </div>
+            </div>
+        </div>
+    }
+    else
+    {
+        @if (!isLanding)
+        {
+            <header class="sticky-top">
+                <nav class="navbar navbar-expand-lg bg-white border-bottom shadow-sm">
+                    <div class="container">
+                        <a class="navbar-brand d-flex align-items-center gap-2" asp-controller="Landing" asp-action="Index">
+                            <span class="d-inline-flex align-items-center justify-content-center rounded-3"
+                                  style="width:36px;height:36px;background:#0d6efd1a;">
+                                <i class="fa-solid fa-book text-primary"></i>
+                            </span>
+                            <span class="fw-bold">Library MS</span>
+                        </a>
+
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#userTopNav">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+
+                        <div class="collapse navbar-collapse" id="userTopNav">
+                            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                                <li class="nav-item">
+                                    <a class="nav-link @(isSach ? "active" : "")" asp-controller="Sach" asp-action="TraCuu">
+                                        <i class="fa-solid fa-magnifying-glass me-1"></i>Tra cứu sách
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link @(isTraCuuPhieu ? "active" : "")" asp-controller="TraCuuPhieu" asp-action="Index">
+                                        <i class="fa-solid fa-receipt me-1"></i>Tra cứu phiếu
+                                    </a>
+                                </li>
+                            </ul>
+
+                            <a class="btn btn-outline-primary btn-sm" href="/Admin/Login">
+                                <i class="fa-solid fa-user-shield me-1"></i>Admin
+                            </a>
+                        </div>
+                    </div>
+                </nav>
+            </header>
+        }
+
+        <main class="container py-3">
+            @RenderBody()
+        </main>
+
+        @if (!isLanding)
+        {
+            <footer class="footer border-top mt-4">
+                <div class="container py-3 d-flex justify-content-between text-muted small">
+                    <div>© @DateTime.Now.Year - LMS</div>
+                    <div><i class="fa-solid fa-shield-halved me-1"></i>Library Management System</div>
+                </div>
+            </footer>
+        }
+    }
+
+    <button id="btnTop" class="btn btn-primary shadow">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+
+    <script>
+        toastr.options = {
+            closeButton: true,
+            progressBar: true,
+            positionClass: "toast-top-right",
+            timeOut: "2500",
+            extendedTimeOut: "1200",
+            showDuration: "150",
+            hideDuration: "150",
+            showMethod: "fadeIn",
+            hideMethod: "fadeOut"
+        };
+
+        @if (TempData["success"] != null)
+        {
+            <text>toastr.success("@TempData["success"]");</text>
+        }
+        @if (TempData["error"] != null)
+        {
+            <text>toastr.error("@TempData["error"]");</text>
+        }
+
+        function initSelect2(root) {
+            var $root = root ? $(root) : $(document);
+            $root.find("select.select2").each(function () {
+                if ($(this).hasClass("select2-hidden-accessible")) return;
+                $(this).select2({
+                    width: "100%",
+                    dropdownParent: $(this).closest(".card, .modal, body")
+                });
+            });
+        }
+
+        function toggleTopBtn() {
+            $("#btnTop").toggle($(window).scrollTop() > 300);
+        }
+
+        (function () {
+            const app = document.getElementById("adminApp");
+            const btn = document.getElementById("btnToggleSidebar");
+            if (!app || !btn) return;
+
+            if (localStorage.getItem("sidebar-collapsed") === "1") {
+                app.classList.add("collapsed");
+            }
+
+            btn.addEventListener("click", function () {
+                app.classList.toggle("collapsed");
+                if (app.classList.contains("collapsed")) localStorage.setItem("sidebar-collapsed", "1");
+                else localStorage.removeItem("sidebar-collapsed");
+            });
+        })();
+
+        $(function () {
+            initSelect2();
+            toggleTopBtn();
+
+            $("#btnTop").on("click", function () {
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            });
+        });
+
+        $(window).on("scroll", toggleTopBtn);
+    </script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

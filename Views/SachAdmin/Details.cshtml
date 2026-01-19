@@ -1,0 +1,175 @@
+﻿@model LMS.Models.Entities.Sach
+@{
+    ViewData["Title"] = "Chi tiết sách";
+    var img = string.IsNullOrWhiteSpace(Model.HinhAnh) ? null : Url.Content("~/images/" + Model.HinhAnh);
+
+    var viTriText = Model.ViTri != null
+        ? $"Dãy {Model.ViTri.SoDay} - Ngăn {Model.ViTri.SoNgan} - Kệ {Model.ViTri.SoKe}"
+        : "-";
+
+    bool conSach = Model.SoLuong > 0;
+}
+
+<div class="container py-4" style="max-width: 1020px;">
+    <div class="card shadow-sm border-0 overflow-hidden">
+
+        <div class="p-4 text-white"
+             style="background: linear-gradient(135deg, #343a40, #6c757d);">
+            <div class="d-flex align-items-center justify-content-between gap-3 flex-wrap">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="rounded-circle d-flex align-items-center justify-content-center"
+                         style="width:56px;height:56px;background: rgba(255,255,255,.20);">
+                        <i class="fa-solid fa-circle-info fa-lg"></i>
+                    </div>
+                    <div>
+                        <h4 class="fw-bold mb-1">@Model.TenSach</h4>
+                        <div class="opacity-75">
+                            <span class="badge text-bg-light border">Mã: #@Model.MaSach</span>
+
+                            @if (conSach)
+                            {
+                                <span class="badge text-bg-success ms-2">
+                                    <i class="fa-solid fa-circle-check me-1"></i>Còn: @Model.SoLuong
+                                </span>
+                            }
+                            else
+                            {
+                                <span class="badge text-bg-secondary ms-2">
+                                    <i class="fa-solid fa-circle-xmark me-1"></i>Hết sách
+                                </span>
+                            }
+                        </div>
+                    </div>
+                </div>
+
+                <div class="d-flex gap-2">
+                    <a class="btn btn-outline-light" href="/SachAdmin/Edit/@Model.MaSach">
+                        <i class="fa-solid fa-pen me-1"></i>Sửa
+                    </a>
+                    <a class="btn btn-light" href="/SachAdmin">
+                        <i class="fa-solid fa-arrow-left me-1"></i>Quay lại
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-body p-4">
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="border rounded-4 bg-light overflow-hidden d-flex align-items-center justify-content-center"
+                         style="min-height: 280px;">
+                        @if (img != null)
+                        {
+                            <img src="@img" class="w-100 h-100" style="object-fit: cover;" alt="@Model.TenSach" />
+                        }
+                        else
+                        {
+                            <div class="text-muted text-center p-4">
+                                <i class="fa-regular fa-image fa-3x mb-2"></i>
+                                <div>Chưa có ảnh bìa</div>
+                            </div>
+                        }
+                    </div>
+
+                    <div class="text-muted small mt-2">
+                        <i class="fa-regular fa-circle-info me-1"></i>
+                        Ảnh bìa lấy từ <code>wwwroot/images</code>
+                    </div>
+                </div>
+
+                <div class="col-md-8">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="p-3 rounded-4 border h-100">
+                                <div class="text-muted small mb-1">
+                                    <i class="fa-solid fa-building me-1"></i>Nhà xuất bản
+                                </div>
+                                <div class="fw-semibold">@Model.NhaXuatBan?.TenNXB</div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="p-3 rounded-4 border h-100">
+                                <div class="text-muted small mb-1">
+                                    <i class="fa-solid fa-user-pen me-1"></i>Tác giả
+                                </div>
+                                <div class="fw-semibold">@Model.TacGia?.TenTG</div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="p-3 rounded-4 border h-100">
+                                <div class="text-muted small mb-1">
+                                    <i class="fa-solid fa-tag me-1"></i>Chủ đề
+                                </div>
+                                <div class="fw-semibold">@(Model.ChuDe?.TenChuDe ?? "-")</div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="p-3 rounded-4 border h-100">
+                                <div class="text-muted small mb-1">
+                                    <i class="fa-solid fa-location-dot me-1"></i>Vị trí
+                                </div>
+                                <div class="fw-semibold">@viTriText</div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="p-3 rounded-4 border h-100">
+                                <div class="text-muted small mb-1">
+                                    <i class="fa-solid fa-language me-1"></i>Ngôn ngữ
+                                </div>
+                                <div class="fw-semibold">@(Model.NgonNgu ?? "-")</div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="p-3 rounded-4 border h-100">
+                                <div class="text-muted small mb-1">
+                                    <i class="fa-solid fa-layer-group me-1"></i>Số lượng tồn
+                                </div>
+                                <div class="fw-semibold">
+                                    <span class="badge @(conSach ? "text-bg-success" : "text-bg-secondary")">
+                                        @Model.SoLuong
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <div class="p-3 rounded-4 border">
+                                <div class="text-muted small mb-1">
+                                    <i class="fa-regular fa-file-lines me-1"></i>Mô tả
+                                </div>
+                                <div class="text-muted" style="white-space: pre-line;">
+                                    @(string.IsNullOrWhiteSpace(Model.MoTa) ? "Chưa có mô tả." : Model.MoTa)
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <div class="d-flex flex-wrap gap-2">
+                                <a class="btn btn-outline-warning" href="/SachAdmin/Edit/@Model.MaSach">
+                                    <i class="fa-solid fa-pen me-1"></i>Sửa sách
+                                </a>
+
+                                <a class="btn btn-outline-secondary" href="/SachAdmin">
+                                    <i class="fa-solid fa-list me-1"></i>Danh sách sách
+                                </a>
+
+                                <a class="btn btn-outline-dark" href="/Dashboard">
+                                    <i class="fa-solid fa-gauge-high me-1"></i>Dashboard
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>

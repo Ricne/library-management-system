@@ -1,0 +1,48 @@
+﻿@model LMS.Models.Entities.PhieuMuonSach
+@{
+    ViewData["Title"] = "Phiếu mượn";
+}
+
+<div class="container py-4" style="max-width:900px;">
+    <div class="card shadow-sm border-0">
+        <div class="card-body p-4">
+            <h4 class="fw-bold mb-1"><i class="fa-solid fa-receipt me-2"></i>Phiếu mượn #@Model.SoPhieu</h4>
+            <div class="text-muted mb-3">Trạng thái: <b>@Model.TrangThai</b></div>
+
+            <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                    <div><b>CCCD:</b> @Model.CCCD</div>
+                    <div><b>Họ tên:</b> @Model.DocGia?.HoTen</div>
+                    <div><b>Địa chỉ:</b> @Model.DocGia?.DiaChi</div>
+                </div>
+                <div class="col-md-6">
+                    <div><b>Ngày mượn:</b> @Model.NgayMuon</div>
+                    <div><b>Ngày trả:</b> @(Model.NgayTra?.ToString() ?? "-")</div>
+                </div>
+            </div>
+
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Sách</th>
+                        <th style="width:140px;" class="text-center">Số lượng mượn</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var ct in Model.ChiTiet)
+                    {
+                        <tr>
+                            <td>@ct.Sach?.TenSach</td>
+                            <td class="text-center">@ct.SoLuongMuon</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+
+            <div class="d-flex gap-2 mt-3">
+                <a class="btn btn-outline-primary" href="/Sach/TraCuu">Tiếp tục tra cứu</a>
+                <a class="btn btn-primary" href="/TraSach">Trả sách</a>
+            </div>
+        </div>
+    </div>
+</div>

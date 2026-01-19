@@ -1,0 +1,124 @@
+﻿@model LMS.Models.ViewModels.MuonTra.DangKyMuonVM
+@{
+    ViewData["Title"] = "Đăng ký mượn";
+    var sachList = ViewBag.SachList as dynamic;
+}
+
+<div class="container py-4" style="max-width:980px;">
+    <div class="card shadow-sm border-0">
+        <div class="card-body p-4">
+            <h4 class="fw-bold mb-1"><i class="fa-solid fa-book-medical me-2"></i>Đăng ký mượn sách</h4>
+            <div class="text-muted mb-3">Mượn lần đầu nhập thông tin, lần sau chỉ cần CCCD.</div>
+
+            @if (!string.IsNullOrEmpty(Model.Error))
+            {
+                <div class="alert alert-danger">@Model.Error</div>
+            }
+
+            <form method="post">
+                @Html.AntiForgeryToken()
+
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <label class="form-label">CCCD</label>
+                        <input class="form-control" asp-for="CCCD" placeholder="12 số" />
+                        <span class="text-danger" asp-validation-for="CCCD"></span>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">Họ tên (lần đầu)</label>
+                        <input class="form-control" asp-for="HoTen" />
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">Địa chỉ (lần đầu)</label>
+                        <input class="form-control" asp-for="DiaChi" />
+                    </div>
+                </div>
+
+                <hr class="my-4" />
+
+                <h6 class="fw-bold mb-2">Danh sách mượn</h6>
+
+                <div id="itemsArea" class="d-flex flex-column gap-2">
+                    @for (int i = 0; i < Model.Items.Count; i++)
+                    {
+                        <div class="row g-2 align-items-end item-row">
+                            <div class="col-md-8">
+                                <label class="form-label">Sách</label>
+                                <select class="form-select select2" name="Items[@i].MaSach">
+                                    <option value="">-- Chọn sách --</option>
+                                    @foreach (var s in (IEnumerable<dynamic>)sachList)
+                                    {
+                                        <option value="@s.MaSach" selected="@(Model.Items[i].MaSach == (int)s.MaSach)">
+                                            @s.TenSach (Còn: @s.SoLuong)
+                                        </option>
+                                    }
+                                </select>
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label">Số lượng</label>
+                                <input class="form-control" type="number" min="1" name="Items[@i].SoLuongMuon" value="@Model.Items[i].SoLuongMuon" />
+                            </div>
+                            <div class="col-md-1">
+                                <button type="button" class="btn btn-outline-danger w-100" onclick="removeRow(this)">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+                            </div>
+                        </div>
+                    }
+                </div>
+
+                <button type="button" class="btn btn-outline-primary mt-3" onclick="addRow()">
+                    <i class="fa-solid fa-plus me-1"></i>Thêm sách
+                </button>
+
+                <div class="d-flex gap-2 mt-4">
+                    <button class="btn btn-primary" type="submit">Xác nhận mượn</button>
+                    <a class="btn btn-outline-secondary" href="/Sach/TraCuu">Quay lại tra cứu</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        function reinitSelect2() { $('.select2').select2(); }
+
+        function addRow() {
+            const idx = document.querySelectorAll('#itemsArea .item-row').length;
+            const template = `
+            <div class="row g-2 align-items-end item-row">
+                <div class="col-md-8">
+                    <label class="form-label">Sách</label>
+                    <select class="form-select select2" name="Items[${idx}].MaSach">
+                        <option value="">-- Chọn sách --</option>
+        @foreach (var s in (IEnumerable<dynamic>)sachList)
+        {
+            <text><option value="@s.MaSach">@s.TenSach (Còn: @s.SoLuong)</option></text>
+        }
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label">Số lượng</label>
+                    <input class="form-control" type="number" min="1" name="Items[${idx}].SoLuongMuon" value="1" />
+                </div>
+                <div class="col-md-1">
+                    <button type="button" class="btn btn-outline-danger w-100" onclick="removeRow(this)">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+            </div>`;
+            document.getElementById('itemsArea').insertAdjacentHTML('beforeend', template);
+            reinitSelect2();
+        }
+
+        function removeRow(btn) {
+            btn.closest('.item-row').remove();
+        }
+
+        $(document).ready(function () { reinitSelect2(); });
+    </script>
+}

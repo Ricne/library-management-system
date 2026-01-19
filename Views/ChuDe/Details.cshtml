@@ -1,0 +1,96 @@
+﻿@model LMS.Models.Entities.ChuDe
+@{
+    ViewData["Title"] = "Chi tiết chủ đề";
+}
+
+<div class="container py-4" style="max-width:720px;">
+    <div class="card shadow-sm border-0 overflow-hidden">
+
+        <div class="p-4 text-white" style="background: linear-gradient(135deg, #17a2b8, #0dcaf0);">
+            <div class="d-flex align-items-center justify-content-between gap-3 flex-wrap">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="rounded-circle d-flex align-items-center justify-content-center"
+                         style="width:52px;height:52px;background: rgba(255,255,255,.25);">
+                        <i class="fa-solid fa-circle-info fa-lg"></i>
+                    </div>
+                    <div>
+                        <h4 class="fw-bold mb-0">Chi tiết Chủ Đề</h4>
+                        <div class="opacity-75">Thông tin chủ đề dùng để phân loại sách</div>
+                    </div>
+                </div>
+
+                <a class="btn btn-outline-light" href="/ChuDe">
+                    <i class="fa-solid fa-arrow-left me-1"></i>Quay lại
+                </a>
+            </div>
+        </div>
+
+        <div class="card-body p-4">
+            <div class="row g-3">
+
+                <div class="col-12">
+                    <div class="p-3 rounded border bg-light">
+                        <div class="row mb-0">
+                            <div class="col-sm-4 text-muted">Mã chủ đề</div>
+                            <div class="col-sm-8 fw-semibold">@Model.MaChuDe</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12">
+                    <div class="p-3 rounded border">
+                        <div class="row mb-0">
+                            <div class="col-sm-4 text-muted">Tên chủ đề</div>
+                            <div class="col-sm-8 fw-semibold">
+                                <i class="fa-solid fa-tag me-1 text-warning"></i>
+                                @Model.TenChuDe
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="d-flex flex-wrap gap-2 mt-4">
+                <a class="btn btn-warning" href="/ChuDe/Edit/@Model.MaChuDe">
+                    <i class="fa-solid fa-pen me-1"></i>Sửa
+                </a>
+
+                <button class="btn btn-outline-danger" type="button" id="btnDelete">
+                    <i class="fa-solid fa-trash me-1"></i>Xóa
+                </button>
+
+                <a class="btn btn-outline-secondary" href="/ChuDe">
+                    <i class="fa-solid fa-list me-1"></i>Danh sách
+                </a>
+            </div>
+
+            <form id="deleteForm" method="post" action="/ChuDe/Delete/@Model.MaChuDe" class="d-none">
+                @Html.AntiForgeryToken()
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        const btn = document.getElementById('btnDelete');
+        if (btn) {
+            btn.addEventListener('click', function () {
+                Swal.fire({
+                    title: 'Xóa chủ đề?',
+                    text: 'Hành động này không thể hoàn tác.',
+                    icon: 'warning',
+                    showCancelButton: true,
+                    confirmButtonText: 'Xóa',
+                    cancelButtonText: 'Hủy',
+                    confirmButtonColor: '#dc3545'
+                }).then((result) => {
+                    if (result.isConfirmed) {
+                        document.getElementById('deleteForm').submit();
+                    }
+                });
+            });
+        }
+    </script>
+}
